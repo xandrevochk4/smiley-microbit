@@ -19,3 +19,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     basic.showIcon(IconNames.Silly)
     basic.showString("lol")
 })
+input.onButtonPressed(Button.B, function () {
+    basic.showIcon(IconNames.Duck)
+    music.play(music.stringPlayable("C D E F G A B C5 ", 120), music.PlaybackMode.UntilDone)
+})
